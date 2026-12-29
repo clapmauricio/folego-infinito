@@ -1,15 +1,15 @@
 # Fôlego Infinito
 
-Corrida arcade sem fim para Windows 10 em diante, com fala pelo leitor de tela ativo e voz do Windows como reserva.
+Corrida arcade sem fim para Windows 10 em diante, com fala pelo leitor de tela ativo e voz do Windows como reserva. Treze ambientes, 254 sons e seis idiomas: português, inglês, espanhol, francês, alemão e italiano. Na primeira abertura, o jogo fala só o nome do idioma sugerido pelo computador e espera a escolha com as setas e Enter. Depois da escolha, ele verifica o áudio, fala o resultado e abre o menu principal. O último ambiente da corrida sequencial é a fazenda, com fardo de feno, vala de irrigação, galinhas voando baixo, sino do celeiro, vaca brava e trator desgovernado, cada um com som próprio, e música de moda de viola. Na corrida, derrotar inimigo, quebrar objeto e subir o combo fazem som, sem fala; item, dano, ambiente e marco de distância continuam falados. Nas configurações, o som binaural, desligado por padrão, posiciona perigos e inimigos ao redor da cabeça com fone de ouvido; se o computador não aceitar, o próprio item avisa e o som comum continua.
 
-Idealizado por Maurício Silva.
+Idealizado por Maurício Silva. Organização e produção Meta Muse. Jogo produzido com inteligência artificial.
 
 ## Como baixar
 
-Na área de releases deste repositório fica o ZIP do jogo portátil. Não precisa de conta no GitHub para baixar. Baixe a versão mais recente, descompacte a pasta Fôlego Infinito e abra o arquivo Folego Infinito.exe.
+Na área de releases deste repositório fica o ZIP do jogo portátil. Não precisa de conta no GitHub para baixar. Baixe a versão mais recente, descompacte a pasta Folego Infinito e abra o arquivo Folego Infinito.exe dentro dela.
 
-O LEIA-ME.html dentro da pasta explica menu, teclas, sons, configurações e atualização.
+O manual do jogador fica na pasta docs, um arquivo por idioma: docs/leia-me-pt.html em português, e leia-me-en, leia-me-es, leia-me-fr, leia-me-de e leia-me-it nos outros idiomas. A página LICENCAS_E_ATRIBUICOES.html, na pasta do jogo, traz licenças e atribuições.
 
 ## Atualização
 
-O jogo verifica se existe versão nova neste repositório. Havendo versão nova, ele pergunta antes de atualizar, baixa o ZIP da release, preserva a pasta saves e reabre na versão nova.
+O jogo verifica se existe versão nova neste repositório. Havendo versão nova, ele pergunta em menu Sim ou Não antes de atualizar, baixa o ZIP da release, preserva a pasta saves e reabre na versão nova. A verificação automática já vem marcada. Quem está na versão 1.11.1 atualiza pelo jogo. Quem vem de versão anterior instala o pacote completo uma última vez, copiando a pasta saves da cópia antiga para a nova.
